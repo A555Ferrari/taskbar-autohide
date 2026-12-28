@@ -33,7 +33,7 @@ irm https://raw.githubusercontent.com/A555Ferrari/taskbar-autohide/main/Update.p
 
 That's it. The command downloads the latest version from GitHub, installs it to a **fixed location** (nothing to choose, download or extract), starts the script and sets up autostart. No reboot and no admin rights needed. At the end it prints the status; with external monitors connected it shows `Auto-Hide aktuell: True` (the status output is in German).
 
-It only runs when you start it, never automatically. You can read [Update.ps1](Update.ps1) first. If a company policy blocks the command, [INSTALL.de.md](INSTALL.de.md) has a ZIP alternative (German).
+It only runs when you start it, never automatically. You can read [Update.ps1](Update.ps1) first. If a company policy blocks the command, [INSTALL.en.md](INSTALL.en.md) has a ZIP alternative.
 
 ### Where is what?
 
@@ -154,7 +154,7 @@ If `Script laeuft` says **NEIN**, the background process is not running. `tah st
 Open a new terminal; the PATH entry only applies to windows started after the installation. It always works with `& "$env:LOCALAPPDATA\TaskbarAutoHide\tah.cmd" status`.
 
 **The one-liner is blocked or fails with an error.**
-Usually a company policy or proxy. Use the ZIP variant in [INSTALL.de.md](INSTALL.de.md) (German).
+Usually a company policy or proxy. Use the ZIP variant in [INSTALL.en.md](INSTALL.en.md).
 
 **The taskbar slides out by itself.**
 Usually an app is flashing (e.g. Teams on a new message), which Windows signals this way. In Windows Settings under Personalization → Taskbar → Taskbar behaviors you can turn off flashing for taskbar apps.
@@ -202,8 +202,8 @@ Transparent and small, all in user context:
 | `Manage.ps1`, `tah.cmd` | The `tah` command (status, update, log, ...) |
 | `config.json` | Default configuration |
 | `README.de.md` | German documentation |
-| `INSTALL.de.md` | Step-by-step install guide for beginners (German) |
-| `CHANGELOG.md` | Changes per version |
+| `INSTALL.en.md`, `INSTALL.de.md` | Step-by-step install guide for beginners, English and German |
+| `CHANGELOG.en.md`, `CHANGELOG.md` | Changes per version, English and German |
 | `LICENSE` | MIT license |
 
 ## License

@@ -216,8 +216,8 @@ Transparent und überschaubar, alles im Benutzerkontext:
 | `Manage.ps1`, `tah.cmd` | Der Befehl `tah` (status, update, log, ...) |
 | `config.json` | Standardkonfiguration |
 | `README.md` | English documentation |
-| `INSTALL.de.md` | Schritt-für-Schritt-Anleitung für Einsteiger |
-| `CHANGELOG.md` | Änderungen pro Version |
+| `INSTALL.de.md`, `INSTALL.en.md` | Schritt-für-Schritt-Anleitung für Einsteiger, deutsch und englisch |
+| `CHANGELOG.md`, `CHANGELOG.en.md` | Änderungen pro Version, deutsch und englisch |
 | `LICENSE` | MIT-Lizenz |
 
 ## Lizenz

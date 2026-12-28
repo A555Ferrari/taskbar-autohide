@@ -1,5 +1,7 @@
 # Installationsanleitung
 
+[English](INSTALL.en.md) | **Deutsch**
+
 Dauert etwa 2 Minuten, Admin-Rechte brauchst du nicht.
 
 Das Tool blendet die Taskleiste automatisch aus, sobald ein externer Monitor oder die Dockingstation dran ist. Nur am Laptop-Display bleibt sie immer sichtbar.

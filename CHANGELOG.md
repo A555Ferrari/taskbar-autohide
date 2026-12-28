@@ -1,5 +1,7 @@
 # Changelog
 
+[English](CHANGELOG.en.md) | **Deutsch**
+
 ## [1.0.6] - 2026-11-06
 
 ### Hinzugefügt
